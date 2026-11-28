@@ -1,0 +1,7 @@
+"line","diagnosis","sample","seq_batch","capture_batch","n_cells"
+"13234","Control","13234_100DIV","SB2","CB4",96
+"CBY48","Control","CBY48_100DIV","SB1","CB2",618
+"DUP1_8","Dup15q","DUP1_8_100DIV","SB1","CB2",411
+"PB_BD1","Control","PB_BD1_100DIV","SB1","CB2",247
+"Rx68i","Dup15q","Rx68i_100DIV","SB1","CB2",247
+"SCC115","Dup15q","SCC115_100DIV","SB3","CB7",386

@@ -1,0 +1,7 @@
+"comparison","cell_type","day","genes_ranked","ambiguous_mapping_rows_removed","repeated_rank_values","go_terms_returned","significant_fdr_005"
+"L56_day50","L5-6",50,12596,0,0,5070,214
+"L56_day100","L5-6",100,13294,0,0,5225,85
+"L56_day150","L5-6",150,10734,0,0,4681,107
+"IPC_day50","IPCs",50,10891,0,0,4792,36
+"IPC_day100","IPCs",100,10004,0,0,4624,0
+"IPC_day150","IPCs",150,10409,0,0,4699,1

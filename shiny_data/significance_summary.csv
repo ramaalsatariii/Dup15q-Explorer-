@@ -1,0 +1,7 @@
+"cell_type","day","genes_tested","significant","higher_in_dup15q","lower_in_dup15q","status"
+"L5-6",50,14268,0,0,0,"Available"
+"L5-6",100,15456,38,28,10,"Available"
+"L5-6",150,11501,65,52,13,"Available"
+"IPCs",50,11643,0,0,0,"Available"
+"IPCs",100,10557,61,33,28,"Available"
+"IPCs",150,11053,20,13,7,"Available"
