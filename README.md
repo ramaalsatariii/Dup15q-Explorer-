@@ -24,6 +24,7 @@ Six cell lines were included:
 | --- | --- | ---: |
 | Control | 13234, CBY48, PB_BD1 | 3 |
 | Dup15q | DUP1_8, Rx68i, SCC115 | 3 |
+| `check_inputs.sh` | Bash script that checks the input files before the R analysis. |
 
 The project focuses on two annotated cell populations: **L5–6 neurons** and **intermediate progenitor cells (IPCs)**. For each population, pseudobulk differential expression and gene-set enrichment were performed separately at days 50, 100 and 150 in vitro. The gene-set score display focuses on L5–6 neurons at days 50 and 150.
 
@@ -89,15 +90,25 @@ The analysis starts with the processed count matrix and metadata supplied by the
    - `counts_matrix.mtx.gz`
    - `counts_features.tsv.gz`
    - `counts_barcodes.tsv.gz`
-2. Install the packages above and set the working directory to the project folder.
-3. In an interactive RStudio session, run:
+2. From the project folder, run the Bash input checks in Terminal:
+
+   ```bash
+   bash check_inputs.sh "/path/to/input/files"
+   ```
+
+   Replace `/path/to/input/files` with the folder containing the four downloaded files. The script checks that the files exist, the matrix dimensions match the feature and barcode lists, and the cell barcodes are present in the metadata.
+
+   The Bash script does not download the files or run the R analysis.
+   
+3. Install the packages above and set the working directory to the project folder.
+4. In an interactive RStudio session, run:
 
 ```r
 source("analysis_combined.R", local = FALSE)
 ```
 
-4. Select the four files when the dialogs appear, in the order listed above. The script writes the resulting tables and GSEA objects to `shiny_data/`.
-5. When the analysis finishes, run `shiny::runApp(".")` to explore the results.
+5. Select the four files when the dialogs appear, in the order listed above. The script writes the resulting tables and GSEA objects to `shiny_data/`.
+6. When the analysis finishes, run `shiny::runApp(".")` to explore the results.
 
 The script may overwrite files already in `shiny_data/`; keep a copy if you need to retain the current results. Processing the count matrix and running the six enrichment analyses can take time and memory. The script uses the installed versions of MSigDB gene sets and annotation packages, so a rerun may differ from the supplied output.
 
