@@ -139,6 +139,6 @@ These are the counts from that run, not a guarantee that a fresh run will reprod
 - Each day is analyzed separately. A difference in significance between days does not by itself establish a statistically significant change in the group effect over time.
 - The findings come from an organoid model of a particular genetic condition and should not be generalized to all autistic people.
 
-## AI-use statement
+## AI-use declaration
 
-The project author carried out the analysis and selected and interpreted the biological questions and results. AI assistance was used in developing and organizing the analysis code and explaining methods. The Shiny app code and interface were generated with AI assistance. The author is responsible for reviewing and understanding the code, outputs and conclusions.
+The project author carried out the analysis and selected and interpreted the biological questions and results. AI assistance was used in developing and organizing the Shiny app code and interface. The author is responsible for reviewing and understanding the code, outputs and conclusions.
