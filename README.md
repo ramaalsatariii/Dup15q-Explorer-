@@ -24,7 +24,6 @@ Six cell lines were included:
 | --- | --- | ---: |
 | Control | 13234, CBY48, PB_BD1 | 3 |
 | Dup15q | DUP1_8, Rx68i, SCC115 | 3 |
-| `check_inputs.sh` | Bash script that checks the input files before the R analysis. |
 
 The project focuses on two annotated cell populations: **L5–6 neurons** and **intermediate progenitor cells (IPCs)**. For each population, pseudobulk differential expression and gene-set enrichment were performed separately at days 50, 100 and 150 in vitro. The gene-set score display focuses on L5–6 neurons at days 50 and 150.
 
@@ -45,6 +44,7 @@ The source organoids include lines derived from people with dup15q syndrome. The
 | `Full_Analysis.R` | Single-cell scoring, pseudobulk analysis, GO GSEA and preparation of app files. |
 | `shiny_data/` | Prepared CSV tables and GSEA R objects used by the app. Keep its subfolders and file names intact. |
 | `README.md` | Project background and instructions. |
+| `check_inputs.sh` | Bash script that checks the input files before the R analysis. |
 
 The `shiny_data` folder contains the L5–6 score and pseudobulk tables, an `ipc_pseudobulk` folder, and a `gsea_results` folder containing GSEA tables, ranked-gene tables and saved `.rds` objects. The saved objects are needed to draw GSEA curves.
 
