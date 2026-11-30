@@ -104,7 +104,7 @@ The analysis starts with the processed count matrix and metadata supplied by the
 4. In an interactive RStudio session, run:
 
 ```r
-source("analysis_combined.R", local = FALSE)
+source("Full_Analysis.R", local = FALSE)
 ```
 
 5. Select the four files when the dialogs appear, in the order listed above. The script writes the resulting tables and GSEA objects to `shiny_data/`.
